@@ -1,0 +1,1 @@
+Asignación de tareas por miembro del equipo.
