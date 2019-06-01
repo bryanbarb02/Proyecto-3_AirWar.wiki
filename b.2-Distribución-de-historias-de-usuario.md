@@ -1,5 +1,5 @@
 * El usuario dispara por medio de una batería antiaérea a los aviones que se mueven de un puto a otro.
-** Criticalidad (Valor): Alta
+*  Criticalidad (Valor): Alta
 o	Frecuencia de Uso: Alta
 •	El usuario quiere disparar más rápido manteniendo presionada la tecla de disparo.
 o	Criticalidad (Valor): Media
