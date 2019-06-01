@@ -1,13 +1,13 @@
-Primera Iteración
-***
+**Primera Iteración**
 
 
 Duración aproximada: X TIEMPO
 
 
 
-Segunda Iteración
 ***
+
+**Segunda Iteración**
 
 
 Duración aproximada: X TIEMPO
