@@ -1,4 +1,4 @@
-•	El usuario dispara por medio de una batería antiaérea a los aviones que se mueven de un puto a otro.
+*El usuario dispara por medio de una batería antiaérea a los aviones que se mueven de un puto a otro.
 
 •	El usuario quiere disparar más rápido manteniendo presionada la tecla de disparo.
 
